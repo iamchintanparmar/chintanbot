@@ -1,0 +1,14 @@
+node_modules/
+dist/
+var/log/
+*.db
+.env
+var/*.db*
+var/.cache/
+
+node_modules/
+dist/
+var/
+.env*
+*.db*
+*.log
